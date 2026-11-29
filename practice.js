@@ -1,5 +1,5 @@
 // ===== সেটিংস: এখানে নিজের তথ্য বসান =====
-const WHATSAPP_NUMBER = "8801700000000"; // দেশ কোডসহ, + ছাড়া
+const WHATSAPP_NUMBER = "8801742220958"; // দেশ কোডসহ, + ছাড়া
 
 // মোবাইল মেনু
 const menuBtn = document.getElementById("menuBtn");
